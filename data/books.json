@@ -1,10 +1,80 @@
 [
  {
+  "id": "B345",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "101 Classic Cookbooks: 501 Classic Recipes",
+  "author": "The Fales Library"
+ },
+ {
+  "id": "B370",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "250 Home Preserving Favorites",
+  "author": "Yvonne Tremblay"
+ },
+ {
+  "id": "B395",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "7 Ways",
+  "author": "Jamie Oliver"
+ },
+ {
   "id": "B243",
   "group": "Cooking & Food",
   "section": "Cooking & Food",
   "title": "A Modern Way to Eat",
   "author": "Anna Jones"
+ },
+ {
+  "id": "B396",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "A New Way to Dinner",
+  "author": "Amanda Hesser; Merrill Stubbs"
+ },
+ {
+  "id": "B388",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "A Taste of India",
+  "author": "Madhur Jaffrey"
+ },
+ {
+  "id": "B383",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "An Invitation to Indian Cooking",
+  "author": "Madhur Jaffrey"
+ },
+ {
+  "id": "B389",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "Any Night Grilling",
+  "author": "Paula Disbrowe"
+ },
+ {
+  "id": "B384",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "Appetite",
+  "author": "Nigel Slater"
+ },
+ {
+  "id": "B468",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "Apples to Oysters: A Food Lover's Tour of Canadian Farms",
+  "author": "Margaret Webb"
+ },
+ {
+  "id": "B408",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "Around the Fire",
+  "author": "Greg Denton; Gabrielle Quiñónez Denton"
  },
  {
   "id": "B291",
@@ -14,11 +84,32 @@
   "author": "Joel MacCharles; Dana Harrison"
  },
  {
+  "id": "B391",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "Bones: Recipes, History, and Lore",
+  "author": "Jennifer McLagan"
+ },
+ {
   "id": "B250",
   "group": "Cooking & Food",
   "section": "Cooking & Food",
   "title": "Bread Recipes",
   "author": "Better Homes & Gardens"
+ },
+ {
+  "id": "B402",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "Bread: A Baker's Book of Techniques and Recipes",
+  "author": "Jeffrey Hamelman"
+ },
+ {
+  "id": "B467",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "Bread: River Cottage Handbook No. 3",
+  "author": "Daniel Stevens"
  },
  {
   "id": "B290",
@@ -28,6 +119,20 @@
   "author": "Melissa Hamilton; Christopher Hirsheimer"
  },
  {
+  "id": "B466",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "Charcuterie and French Pork Cookery",
+  "author": "Jane Grigson"
+ },
+ {
+  "id": "B350",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "Chasing Smoke: Cooking over Fire Around the Levant",
+  "author": "Sarit Packer; Itamar Srulovich"
+ },
+ {
   "id": "B240",
   "group": "Cooking & Food",
   "section": "Cooking & Food",
@@ -35,11 +140,53 @@
   "author": "Ginette Mathiot"
  },
  {
+  "id": "B352",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "Classic German Baking",
+  "author": "Luisa Weiss"
+ },
+ {
+  "id": "B356",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "Comfort Me with Apples",
+  "author": "Ruth Reichl"
+ },
+ {
   "id": "B238",
   "group": "Cooking & Food",
   "section": "Cooking & Food",
   "title": "Cook This Book",
   "author": "Molly Baz"
+ },
+ {
+  "id": "B347",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "Cook90",
+  "author": "David Tamarkin"
+ },
+ {
+  "id": "B344",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "Cooking by Hand",
+  "author": "Paul Bertolli"
+ },
+ {
+  "id": "B407",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "Cooking Meat",
+  "author": "Peter Sanagan"
+ },
+ {
+  "id": "B329",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "Dear Francesca",
+  "author": "Mary Contini"
  },
  {
   "id": "B244",
@@ -56,6 +203,13 @@
   "author": "Melissa Clark"
  },
  {
+  "id": "B380",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "Eastern Vegetarian Cooking",
+  "author": "Madhur Jaffrey"
+ },
+ {
   "id": "B276",
   "group": "Cooking & Food",
   "section": "Cooking & Food",
@@ -63,11 +217,32 @@
   "author": ""
  },
  {
+  "id": "B366",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "Farm, Fire & Feast",
+  "author": "Michael Smith"
+ },
+ {
+  "id": "B381",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "French Leave",
+  "author": "John Burton Race"
+ },
+ {
   "id": "B249",
   "group": "Cooking & Food",
   "section": "Cooking & Food",
   "title": "From the Oven to the Table",
   "author": "Diana Henry"
+ },
+ {
+  "id": "B393",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "Gastropub Classics",
+  "author": "Trish Hilferty"
  },
  {
   "id": "B289",
@@ -82,6 +257,20 @@
   "section": "Cooking & Food",
   "title": "Gordon Ramsay: Kitchen Heaven",
   "author": "Gordon Ramsay"
+ },
+ {
+  "id": "B465",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "Greenfeast: Autumn, Winter",
+  "author": "Nigel Slater"
+ },
+ {
+  "id": "B505",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "Half Baked Harvest Cookbook",
+  "author": "Tieghan Gerard"
  },
  {
   "id": "B261",
@@ -105,11 +294,39 @@
   "author": "Yvette van Boven"
  },
  {
+  "id": "B406",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "Home Made Christmas",
+  "author": "Yvette van Boven"
+ },
+ {
   "id": "B192",
   "group": "Cooking & Food",
   "section": "Cooking & Food",
   "title": "Homebrewed Vinegar",
   "author": "Kirsten K. Shockey"
+ },
+ {
+  "id": "B328",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "How to Cook Everything Vegetarian",
+  "author": "Mark Bittman"
+ },
+ {
+  "id": "B392",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "How to Cook the Perfect...",
+  "author": "Marcus Wareing"
+ },
+ {
+  "id": "B359",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "In Defense of Food",
+  "author": "Michael Pollan"
  },
  {
   "id": "B297",
@@ -126,11 +343,81 @@
   "author": "Gennaro Contaldo"
  },
  {
+  "id": "B399",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "Jamie at Home",
+  "author": "Jamie Oliver"
+ },
+ {
+  "id": "B334",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "Jamie Oliver's Food Escapes",
+  "author": "Jamie Oliver"
+ },
+ {
+  "id": "B401",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "Jerusalem",
+  "author": "Yotam Ottolenghi; Sami Tamimi"
+ },
+ {
+  "id": "B368",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "Joe Beef: Surviving the Apocalypse",
+  "author": "Frédéric Morin; David McMillan; Meredith Erickson"
+ },
+ {
+  "id": "B372",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "Joy of Cooking",
+  "author": "Irma S. Rombauer; Marion Rombauer Becker"
+ },
+ {
   "id": "B242",
   "group": "Cooking & Food",
   "section": "Cooking & Food",
   "title": "Lucky Peach: 101 Easy Asian Recipes",
   "author": "Peter Meehan; the editors of Lucky Peach"
+ },
+ {
+  "id": "B375",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "Made in India",
+  "author": "Meera Sodha"
+ },
+ {
+  "id": "B343",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "Marie Claire Food Fast",
+  "author": "Donna Hay"
+ },
+ {
+  "id": "B385",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "Mediterranean Clay Pot Cooking",
+  "author": "Paula Wolfert"
+ },
+ {
+  "id": "B330",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "Modern Classics, Book 1",
+  "author": "Donna Hay"
+ },
+ {
+  "id": "B351",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "More Mexican Everyday",
+  "author": "Rick Bayless; Deann Groen Bayless"
  },
  {
   "id": "B293",
@@ -140,11 +427,109 @@
   "author": "Niloufer Ichaporia King"
  },
  {
+  "id": "B404",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "NOPI",
+  "author": "Yotam Ottolenghi; Ramael Scully"
+ },
+ {
+  "id": "B331",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "Off the Shelf",
+  "author": "Donna Hay"
+ },
+ {
+  "id": "B400",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "Pork & Sons",
+  "author": "Stéphane Reynaud"
+ },
+ {
+  "id": "B371",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "Preservation Society Home Preserves",
+  "author": "Camilla Wynne"
+ },
+ {
+  "id": "B340",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "Preserved",
+  "author": "Nick Sandler; Johnny Acton"
+ },
+ {
+  "id": "B361",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "Real Cooking",
+  "author": "Nigel Slater"
+ },
+ {
+  "id": "B348",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "Real Fast Food",
+  "author": "Nigel Slater"
+ },
+ {
+  "id": "B336",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "Real Food",
+  "author": "Nigel Slater"
+ },
+ {
+  "id": "B364",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "Salt, Fat, Acid, Heat",
+  "author": "Samin Nosrat"
+ },
+ {
+  "id": "B390",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "Seven Fires: Grilling the Argentine Way",
+  "author": "Francis Mallmann"
+ },
+ {
+  "id": "B382",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "Seven Spoons",
+  "author": "Tara O'Brady"
+ },
+ {
+  "id": "B373",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "Sheet Pan Everything",
+  "author": "Ricardo Larrivée"
+ },
+ {
+  "id": "B365",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "Ship to Shore: Straight Talk from the Seafood Counter",
+  "author": "John Bil"
+ },
+ {
   "id": "B241",
   "group": "Cooking & Food",
   "section": "Cooking & Food",
   "title": "Simple",
   "author": "Yotam Ottolenghi"
+ },
+ {
+  "id": "B357",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "Simple Essentials: Chicken",
+  "author": "Donna Hay"
  },
  {
   "id": "B239",
@@ -161,11 +546,53 @@
   "author": "Lenore Newman"
  },
  {
+  "id": "B363",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "Tartine Book No. 3",
+  "author": "Chad Robertson"
+ },
+ {
+  "id": "B349",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "Taste: Surprising Stories and Science About Why Food Tastes Good",
+  "author": "Barb Stuckey"
+ },
+ {
+  "id": "B397",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "Tender, Volume I",
+  "author": "Nigel Slater"
+ },
+ {
+  "id": "B353",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "The Art of Living According to Joe Beef",
+  "author": "Frédéric Morin; David McMillan; Meredith Erickson"
+ },
+ {
   "id": "B227",
   "group": "Cooking & Food",
   "section": "Cooking & Food",
   "title": "The Bread Baker's Apprentice",
   "author": "Peter Reinhart"
+ },
+ {
+  "id": "B335",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "The Bread Builders: Hearth Loaves and Masonry Ovens",
+  "author": "Daniel Wing; Alan Scott"
+ },
+ {
+  "id": "B342",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "The Butcher, the Baker, the Wine and Cheese Maker by the Sea",
+  "author": "Jennifer Schell"
  },
  {
   "id": "B294",
@@ -175,11 +602,81 @@
   "author": "Paula Wolfert"
  },
  {
+  "id": "B338",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "The Dean & DeLuca Cookbook",
+  "author": "David Rosengarten"
+ },
+ {
+  "id": "B376",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "The Depanneur Cookbook",
+  "author": "Len Senater"
+ },
+ {
+  "id": "B410",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "The French Laundry Cookbook",
+  "author": "Thomas Keller"
+ },
+ {
+  "id": "B378",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "The French Market Cookbook",
+  "author": "Clotilde Dusoulier"
+ },
+ {
+  "id": "B341",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "The Herball's Guide to Botanical Drinks",
+  "author": "Michael Isted"
+ },
+ {
   "id": "B298",
   "group": "Cooking & Food",
   "section": "Cooking & Food",
   "title": "The Hot Bread Kitchen Cookbook",
   "author": "Jessamyn Waldman Rodriguez"
+ },
+ {
+  "id": "B355",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "The Italian Country Table",
+  "author": "Lynne Rossetto Kasper"
+ },
+ {
+  "id": "B339",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "The Kinfolk Table",
+  "author": "Nathan Williams"
+ },
+ {
+  "id": "B369",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "The Kitchen Diaries",
+  "author": "Nigel Slater"
+ },
+ {
+  "id": "B333",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "The Kitchen Diaries II",
+  "author": "Nigel Slater"
+ },
+ {
+  "id": "B496",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "The Neal's Yard Bakery Wholefood Cookbook",
+  "author": "Rachel Haigh"
  },
  {
   "id": "B107",
@@ -189,6 +686,13 @@
   "author": "Tom Stevenson"
  },
  {
+  "id": "B374",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "The New Soup Bible",
+  "author": "Anne Sheasby"
+ },
+ {
   "id": "B246",
   "group": "Cooking & Food",
   "section": "Cooking & Food",
@@ -196,11 +700,95 @@
   "author": "Sam Sifton"
  },
  {
+  "id": "B398",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "The Noma Guide to Fermentation",
+  "author": "René Redzepi; David Zilber"
+ },
+ {
+  "id": "B394",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "The Old World Kitchen",
+  "author": "Elisabeth Luard"
+ },
+ {
+  "id": "B354",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "The River Cottage Cookbook",
+  "author": "Hugh Fearnley-Whittingstall"
+ },
+ {
+  "id": "B403",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "The River Cottage Fish Book",
+  "author": "Hugh Fearnley-Whittingstall; Nick Fisher"
+ },
+ {
+  "id": "B409",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "The Silver Spoon",
+  "author": ""
+ },
+ {
+  "id": "B367",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "The Taste of Country Cooking",
+  "author": "Edna Lewis"
+ },
+ {
   "id": "B247",
   "group": "Cooking & Food",
   "section": "Cooking & Food",
   "title": "The Wurst! The Very Best of German Food",
   "author": "Otto Wolff"
+ },
+ {
+  "id": "B387",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "Tin Can Magic",
+  "author": "Jessica Elliott Dennison"
+ },
+ {
+  "id": "B379",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "Tonic",
+  "author": "Tanita de Ruijt"
+ },
+ {
+  "id": "B362",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "Ultimate Veg",
+  "author": "Jamie Oliver"
+ },
+ {
+  "id": "B377",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "Wild Food from Land and Sea",
+  "author": "Marco Pierre White"
+ },
+ {
+  "id": "B337",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "Wood-Fired Cooking",
+  "author": "Mary Karlin"
+ },
+ {
+  "id": "B405",
+  "group": "Cooking & Food",
+  "section": "Cooking & Food",
+  "title": "Your Daily Veg",
+  "author": "Joe Woodhouse"
  },
  {
   "id": "B258",
@@ -238,6 +826,13 @@
   "author": "E. Annie Proulx"
  },
  {
+  "id": "B428",
+  "group": "Fiction",
+  "section": "Literary Fiction & Poetry",
+  "title": "All the Pretty Horses",
+  "author": "Cormac McCarthy"
+ },
+ {
   "id": "B072",
   "group": "Fiction",
   "section": "Literary Fiction & Poetry",
@@ -257,6 +852,13 @@
   "section": "Literary Fiction & Poetry",
   "title": "Catch-22",
   "author": "Joseph Heller"
+ },
+ {
+  "id": "B419",
+  "group": "Fiction",
+  "section": "Literary Fiction & Poetry",
+  "title": "Crazy Rich Asians",
+  "author": "Kevin Kwan"
  },
  {
   "id": "B145",
@@ -294,6 +896,13 @@
   "author": "Haruki Murakami"
  },
  {
+  "id": "B445",
+  "group": "Fiction",
+  "section": "Literary Fiction & Poetry",
+  "title": "French Exit",
+  "author": "Patrick deWitt"
+ },
+ {
   "id": "B005",
   "group": "Fiction",
   "section": "Literary Fiction & Poetry",
@@ -329,6 +938,20 @@
   "author": "Nick Hornby"
  },
  {
+  "id": "B418",
+  "group": "Fiction",
+  "section": "Literary Fiction & Poetry",
+  "title": "Ishmael",
+  "author": "Daniel Quinn"
+ },
+ {
+  "id": "B437",
+  "group": "Fiction",
+  "section": "Literary Fiction & Poetry",
+  "title": "Jazz",
+  "author": "Toni Morrison"
+ },
+ {
   "id": "B024",
   "group": "Fiction",
   "section": "Literary Fiction & Poetry",
@@ -341,6 +964,13 @@
   "section": "Literary Fiction & Poetry",
   "title": "Jim the Boy",
   "author": "Tony Earley"
+ },
+ {
+  "id": "B436",
+  "group": "Fiction",
+  "section": "Literary Fiction & Poetry",
+  "title": "Juliet, Naked",
+  "author": "Nick Hornby"
  },
  {
   "id": "B315",
@@ -357,6 +987,20 @@
   "author": "Anthony de Sa"
  },
  {
+  "id": "B417",
+  "group": "Fiction",
+  "section": "Literary Fiction & Poetry",
+  "title": "Love in a Blue Time",
+  "author": "Hanif Kureishi"
+ },
+ {
+  "id": "B422",
+  "group": "Fiction",
+  "section": "Literary Fiction & Poetry",
+  "title": "Man and Boy",
+  "author": "Tony Parsons"
+ },
+ {
   "id": "B193",
   "group": "Fiction",
   "section": "Literary Fiction & Poetry",
@@ -369,6 +1013,13 @@
   "section": "Literary Fiction & Poetry",
   "title": "Neue Vahr Süd",
   "author": "Sven Regener"
+ },
+ {
+  "id": "B435",
+  "group": "Fiction",
+  "section": "Literary Fiction & Poetry",
+  "title": "One Hundred Years of Solitude",
+  "author": "Gabriel García Márquez"
  },
  {
   "id": "B130",
@@ -399,6 +1050,13 @@
   "author": "Nikolai Gogol"
  },
  {
+  "id": "B444",
+  "group": "Fiction",
+  "section": "Literary Fiction & Poetry",
+  "title": "That Time I Loved You",
+  "author": "Carrianne Leung"
+ },
+ {
   "id": "B054",
   "group": "Fiction",
   "section": "Literary Fiction & Poetry",
@@ -413,11 +1071,39 @@
   "author": "Iain Banks"
  },
  {
+  "id": "B432",
+  "group": "Fiction",
+  "section": "Literary Fiction & Poetry",
+  "title": "The Canterbury Tales",
+  "author": "Geoffrey Chaucer"
+ },
+ {
+  "id": "B479",
+  "group": "Fiction",
+  "section": "Literary Fiction & Poetry",
+  "title": "The Casual Vacancy",
+  "author": "J. K. Rowling"
+ },
+ {
+  "id": "B429",
+  "group": "Fiction",
+  "section": "Literary Fiction & Poetry",
+  "title": "The Collected Short Stories of Roald Dahl",
+  "author": "Roald Dahl"
+ },
+ {
   "id": "B146",
   "group": "Fiction",
   "section": "Literary Fiction & Poetry",
   "title": "The Crow Road",
   "author": "Iain Banks"
+ },
+ {
+  "id": "B416",
+  "group": "Fiction",
+  "section": "Literary Fiction & Poetry",
+  "title": "The Decameron",
+  "author": "Giovanni Boccaccio"
  },
  {
   "id": "B312",
@@ -462,6 +1148,13 @@
   "author": "Charles Dickens"
  },
  {
+  "id": "B482",
+  "group": "Fiction",
+  "section": "Literary Fiction & Poetry",
+  "title": "The Pregnant Widow",
+  "author": "Martin Amis"
+ },
+ {
   "id": "B119",
   "group": "Fiction",
   "section": "Literary Fiction & Poetry",
@@ -497,11 +1190,39 @@
   "author": "Haruki Murakami"
  },
  {
+  "id": "B427",
+  "group": "Fiction",
+  "section": "Literary Fiction & Poetry",
+  "title": "Therapy",
+  "author": "David Lodge"
+ },
+ {
   "id": "B182",
   "group": "Fiction",
   "section": "Literary Fiction & Poetry",
   "title": "Through Black Spruce",
   "author": "Joseph Boyden"
+ },
+ {
+  "id": "B434",
+  "group": "Fiction",
+  "section": "Literary Fiction & Poetry",
+  "title": "Tropic of Cancer",
+  "author": "Henry Miller"
+ },
+ {
+  "id": "B438",
+  "group": "Fiction",
+  "section": "Literary Fiction & Poetry",
+  "title": "Turning Thirty",
+  "author": "Mike Gayle"
+ },
+ {
+  "id": "B425",
+  "group": "Fiction",
+  "section": "Literary Fiction & Poetry",
+  "title": "Whit",
+  "author": "Iain Banks"
  },
  {
   "id": "B133",
@@ -511,11 +1232,25 @@
   "author": "Zadie Smith"
  },
  {
+  "id": "B423",
+  "group": "Fiction",
+  "section": "Literary Fiction & Poetry",
+  "title": "Withnail and I",
+  "author": "Bruce Robinson"
+ },
+ {
   "id": "B295",
   "group": "Fiction",
   "section": "Crime & Thriller",
   "title": "Bad Monkey",
   "author": "Carl Hiaasen"
+ },
+ {
+  "id": "B490",
+  "group": "Fiction",
+  "section": "Crime & Thriller",
+  "title": "Beggars Banquet",
+  "author": "Ian Rankin"
  },
  {
   "id": "B233",
@@ -530,6 +1265,13 @@
   "section": "Crime & Thriller",
   "title": "Bleeding Hearts",
   "author": "Ian Rankin"
+ },
+ {
+  "id": "B485",
+  "group": "Fiction",
+  "section": "Crime & Thriller",
+  "title": "Booked for Murder",
+  "author": "Val McDermid"
  },
  {
   "id": "B140",
@@ -595,11 +1337,25 @@
   "author": "Henning Mankell"
  },
  {
+  "id": "B491",
+  "group": "Fiction",
+  "section": "Crime & Thriller",
+  "title": "Friday on My Mind",
+  "author": "Nicci French"
+ },
+ {
   "id": "B181",
   "group": "Fiction",
   "section": "Crime & Thriller",
   "title": "From Russia with Love",
   "author": "Ian Fleming"
+ },
+ {
+  "id": "B470",
+  "group": "Fiction",
+  "section": "Crime & Thriller",
+  "title": "His Last Bow",
+  "author": "Arthur Conan Doyle"
  },
  {
   "id": "B230",
@@ -628,6 +1384,20 @@
   "section": "Crime & Thriller",
   "title": "Lucky You",
   "author": "Carl Hiaasen"
+ },
+ {
+  "id": "B440",
+  "group": "Fiction",
+  "section": "Crime & Thriller",
+  "title": "Miss Smilla's Feeling for Snow",
+  "author": "Peter Høeg"
+ },
+ {
+  "id": "B489",
+  "group": "Fiction",
+  "section": "Crime & Thriller",
+  "title": "Murder on the Red River",
+  "author": "Marcie R. Rendon"
  },
  {
   "id": "B143",
@@ -672,6 +1442,13 @@
   "author": "Elmore Leonard"
  },
  {
+  "id": "B487",
+  "group": "Fiction",
+  "section": "Crime & Thriller",
+  "title": "Robert Ludlum's The Bourne Deception",
+  "author": "Eric Van Lustbader"
+ },
+ {
   "id": "B139",
   "group": "Fiction",
   "section": "Crime & Thriller",
@@ -684,6 +1461,13 @@
   "section": "Crime & Thriller",
   "title": "Slow Horses",
   "author": "Mick Herron"
+ },
+ {
+  "id": "B488",
+  "group": "Fiction",
+  "section": "Crime & Thriller",
+  "title": "Storm Front",
+  "author": "John Sandford"
  },
  {
   "id": "B169",
@@ -705,6 +1489,20 @@
   "section": "Crime & Thriller",
   "title": "The Blood of Angels",
   "author": "Michael Marshall"
+ },
+ {
+  "id": "B439",
+  "group": "Fiction",
+  "section": "Crime & Thriller",
+  "title": "The Carl Hiaasen Omnibus: Tourist Season, Double Whammy, Skin Tight",
+  "author": "Carl Hiaasen"
+ },
+ {
+  "id": "B433",
+  "group": "Fiction",
+  "section": "Crime & Thriller",
+  "title": "The Case of the Negligent Nymph",
+  "author": "Erle Stanley Gardner"
  },
  {
   "id": "B237",
@@ -763,6 +1561,13 @@
   "author": "Richard Osman"
  },
  {
+  "id": "B360",
+  "group": "Fiction",
+  "section": "Crime & Thriller",
+  "title": "The Punishment She Deserves",
+  "author": "Elizabeth George"
+ },
+ {
   "id": "B092",
   "group": "Fiction",
   "section": "Crime & Thriller",
@@ -798,11 +1603,32 @@
   "author": "Seichō Matsumoto"
  },
  {
+  "id": "B450",
+  "group": "Fiction",
+  "section": "Science Fiction",
+  "title": "A Fall of Moondust",
+  "author": "Arthur C. Clarke"
+ },
+ {
   "id": "B313",
   "group": "Fiction",
   "section": "Science Fiction",
   "title": "All Tomorrow's Parties",
   "author": "William Gibson"
+ },
+ {
+  "id": "B424",
+  "group": "Fiction",
+  "section": "Science Fiction",
+  "title": "Automated Alice",
+  "author": "Jeff Noon"
+ },
+ {
+  "id": "B473",
+  "group": "Fiction",
+  "section": "Science Fiction",
+  "title": "Catseye",
+  "author": "Andre Norton"
  },
  {
   "id": "B125",
@@ -831,6 +1657,20 @@
   "section": "Science Fiction",
   "title": "Hyperion",
   "author": "Dan Simmons"
+ },
+ {
+  "id": "B386",
+  "group": "Fiction",
+  "section": "Science Fiction",
+  "title": "Light from Uncommon Stars",
+  "author": "Ryka Aoki"
+ },
+ {
+  "id": "B430",
+  "group": "Fiction",
+  "section": "Science Fiction",
+  "title": "Neuromancer",
+  "author": "William Gibson"
  },
  {
   "id": "B150",
@@ -868,6 +1708,13 @@
   "author": "Iain M. Banks"
  },
  {
+  "id": "B472",
+  "group": "Fiction",
+  "section": "Science Fiction",
+  "title": "The Time Traders",
+  "author": "Andre Norton"
+ },
+ {
   "id": "B321",
   "group": "Fiction",
   "section": "Science Fiction",
@@ -889,11 +1736,32 @@
   "author": "Christopher Moore"
  },
  {
+  "id": "B481",
+  "group": "Fiction",
+  "section": "Fantasy & Horror",
+  "title": "American Gods",
+  "author": "Neil Gaiman"
+ },
+ {
+  "id": "B443",
+  "group": "Fiction",
+  "section": "Fantasy & Horror",
+  "title": "Bad Cree",
+  "author": "Jessica Johns"
+ },
+ {
   "id": "B324",
   "group": "Fiction",
   "section": "Fantasy & Horror",
   "title": "Fool",
   "author": "Christopher Moore"
+ },
+ {
+  "id": "B471",
+  "group": "Fiction",
+  "section": "Fantasy & Horror",
+  "title": "Fragile Things: Short Fictions and Wonders",
+  "author": "Neil Gaiman"
  },
  {
   "id": "B030",
@@ -917,6 +1785,13 @@
   "author": "Silvia Moreno-Garcia"
  },
  {
+  "id": "B441",
+  "group": "Fiction",
+  "section": "Fantasy & Horror",
+  "title": "Mythos",
+  "author": "Stephen Fry"
+ },
+ {
   "id": "B301",
   "group": "Fiction",
   "section": "Fantasy & Horror",
@@ -924,11 +1799,60 @@
   "author": "Robert Rankin"
  },
  {
+  "id": "B475",
+  "group": "Fiction",
+  "section": "Historical Fiction",
+  "title": "A Column of Fire",
+  "author": "Ken Follett"
+ },
+ {
+  "id": "B442",
+  "group": "Fiction",
+  "section": "Historical Fiction",
+  "title": "A Traveler at the Gates of Wisdom",
+  "author": "John Boyne"
+ },
+ {
+  "id": "B463",
+  "group": "Fiction",
+  "section": "Historical Fiction",
+  "title": "Dear Mrs. Bird",
+  "author": "AJ Pearce"
+ },
+ {
+  "id": "B448",
+  "group": "Fiction",
+  "section": "Historical Fiction",
+  "title": "Heresy",
+  "author": "S. J. Parris"
+ },
+ {
+  "id": "B446",
+  "group": "Fiction",
+  "section": "Historical Fiction",
+  "title": "Prophecy",
+  "author": "S. J. Parris"
+ },
+ {
+  "id": "B449",
+  "group": "Fiction",
+  "section": "Historical Fiction",
+  "title": "Sacrilege",
+  "author": "S. J. Parris"
+ },
+ {
   "id": "B094",
   "group": "Fiction",
   "section": "Historical Fiction",
   "title": "Schattenschwester",
   "author": "Lucinda Riley"
+ },
+ {
+  "id": "B460",
+  "group": "Fiction",
+  "section": "Fantasy & Horror",
+  "title": "Norse Mythology",
+  "author": "Neil Gaiman"
  },
  {
   "id": "B068",
@@ -945,11 +1869,25 @@
   "author": "S. A. Chakraborty"
  },
  {
+  "id": "B492",
+  "group": "Fiction",
+  "section": "Fantasy & Horror",
+  "title": "The Hollow Chocolate Bunnies of the Apocalypse",
+  "author": "Robert Rankin"
+ },
+ {
   "id": "B232",
   "group": "Fiction",
   "section": "Fantasy & Horror",
   "title": "The Lord of the Rings",
   "author": "J. R. R. Tolkien"
+ },
+ {
+  "id": "B474",
+  "group": "Fiction",
+  "section": "Fantasy & Horror",
+  "title": "The Ocean at the End of the Lane",
+  "author": "Neil Gaiman"
  },
  {
   "id": "B326",
@@ -964,6 +1902,20 @@
   "section": "Fantasy & Horror",
   "title": "The Truth",
   "author": "Terry Pratchett"
+ },
+ {
+  "id": "B477",
+  "group": "Fiction",
+  "section": "Fantasy & Horror",
+  "title": "The Wisdom of Crowds",
+  "author": "Joe Abercrombie"
+ },
+ {
+  "id": "B456",
+  "group": "Fiction",
+  "section": "Fantasy & Horror",
+  "title": "Troy",
+  "author": "Stephen Fry"
  },
  {
   "id": "B039",
@@ -1071,6 +2023,13 @@
   "author": "Ruth Downie"
  },
  {
+  "id": "B411",
+  "group": "Fiction",
+  "section": "Historical Fiction",
+  "title": "The Book of Negroes",
+  "author": "Lawrence Hill"
+ },
+ {
   "id": "B167",
   "group": "Fiction",
   "section": "Historical Fiction",
@@ -1083,6 +2042,27 @@
   "section": "Historical Fiction",
   "title": "The Samurai Detectives, Vol. 1",
   "author": "Shotaro Ikenami"
+ },
+ {
+  "id": "B454",
+  "group": "Fiction",
+  "section": "Historical Fiction",
+  "title": "The Sisters Brothers",
+  "author": "Patrick deWitt"
+ },
+ {
+  "id": "B453",
+  "group": "Fiction",
+  "section": "Historical Fiction",
+  "title": "The Tattooist of Auschwitz",
+  "author": "Heather Morris"
+ },
+ {
+  "id": "B447",
+  "group": "Fiction",
+  "section": "Historical Fiction",
+  "title": "Treachery",
+  "author": "S. J. Parris"
  },
  {
   "id": "B299",
@@ -1099,11 +2079,25 @@
   "author": "Andrew Thompson"
  },
  {
+  "id": "B486",
+  "group": "Fiction",
+  "section": "Humour",
+  "title": "Dare Ya! The Book of Truth or Dare",
+  "author": "Courtney Carbone"
+ },
+ {
   "id": "B101",
   "group": "Fiction",
   "section": "Humour",
   "title": "Die allerneueste klassische Sau",
   "author": "Hermann Kinder (ed.)"
+ },
+ {
+  "id": "B455",
+  "group": "Fiction",
+  "section": "Humour",
+  "title": "Extreme Vinyl Café",
+  "author": "Stuart McLean"
  },
  {
   "id": "B198",
@@ -1134,6 +2128,27 @@
   "author": "Robert Gernhardt"
  },
  {
+  "id": "B426",
+  "group": "Fiction",
+  "section": "Children's & YA",
+  "title": "Harry Potter and the Prisoner of Azkaban",
+  "author": "J. K. Rowling"
+ },
+ {
+  "id": "B452",
+  "group": "Fiction",
+  "section": "Children's & YA",
+  "title": "I Survived the Nazi Invasion, 1944",
+  "author": "Lauren Tarshis"
+ },
+ {
+  "id": "B461",
+  "group": "Fiction",
+  "section": "Children's & YA",
+  "title": "Illustrated Stories from Shakespeare",
+  "author": "Usborne"
+ },
+ {
   "id": "B296",
   "group": "Fiction",
   "section": "Children's & YA",
@@ -1146,6 +2161,13 @@
   "section": "Children's & YA",
   "title": "The Bones of Ruin",
   "author": "Sarah Raughley"
+ },
+ {
+  "id": "B459",
+  "group": "Fiction",
+  "section": "Children's & YA",
+  "title": "The Daring Escape of the Misfit Menagerie",
+  "author": "Jacqueline Resnick"
  },
  {
   "id": "B120",
@@ -1174,6 +2196,34 @@
   "section": "Children's & YA",
   "title": "The Sea of Monsters",
   "author": "Rick Riordan"
+ },
+ {
+  "id": "B464",
+  "group": "Fiction",
+  "section": "Children's & YA",
+  "title": "The Wonderful Story of Henry Sugar",
+  "author": "Roald Dahl"
+ },
+ {
+  "id": "B431",
+  "group": "Fiction",
+  "section": "Children's & YA",
+  "title": "Warriors: The New Prophecy: Dawn",
+  "author": "Erin Hunter"
+ },
+ {
+  "id": "B420",
+  "group": "Fiction",
+  "section": "Children's & YA",
+  "title": "Werke: Nacherzählungen",
+  "author": "Erich Kästner"
+ },
+ {
+  "id": "B332",
+  "group": "Non-fiction",
+  "section": "History & True Crime",
+  "title": "Champlain's Dream",
+  "author": "David Hackett Fischer"
  },
  {
   "id": "B303",
@@ -1211,6 +2261,13 @@
   "author": "Craig Taylor"
  },
  {
+  "id": "B480",
+  "group": "Non-fiction",
+  "section": "History & True Crime",
+  "title": "Making Friends with Hitler",
+  "author": "Ian Kershaw"
+ },
+ {
   "id": "B253",
   "group": "Non-fiction",
   "section": "History & True Crime",
@@ -1218,11 +2275,25 @@
   "author": "John Berendt"
  },
  {
+  "id": "B457",
+  "group": "Non-fiction",
+  "section": "History & True Crime",
+  "title": "Seven Fallen Feathers",
+  "author": "Tanya Talaga"
+ },
+ {
   "id": "B267",
   "group": "Non-fiction",
   "section": "History & True Crime",
   "title": "SPQR: A History of Ancient Rome",
   "author": "Mary Beard"
+ },
+ {
+  "id": "B484",
+  "group": "Non-fiction",
+  "section": "History & True Crime",
+  "title": "The Company: The Rise and Fall of the Hudson's Bay Empire",
+  "author": "Stephen R. Bown"
  },
  {
   "id": "B191",
@@ -1237,6 +2308,20 @@
   "section": "History & True Crime",
   "title": "The Just",
   "author": "Jan Brokken"
+ },
+ {
+  "id": "B478",
+  "group": "Non-fiction",
+  "section": "History & True Crime",
+  "title": "The Way of a Ship",
+  "author": "Derek Lundy"
+ },
+ {
+  "id": "B476",
+  "group": "Non-fiction",
+  "section": "History & True Crime",
+  "title": "Visual History of the World",
+  "author": "National Geographic"
  },
  {
   "id": "B270",
@@ -1351,6 +2436,13 @@
   "author": "Elton John"
  },
  {
+  "id": "B415",
+  "group": "Non-fiction",
+  "section": "Memoir & Biography",
+  "title": "One Man's Wilderness",
+  "author": "Sam Keith; Richard Proenneke"
+ },
+ {
   "id": "B047",
   "group": "Non-fiction",
   "section": "Memoir & Biography",
@@ -1384,6 +2476,62 @@
   "section": "Science & Nature",
   "title": "Entangled Life",
   "author": "Merlin Sheldrake"
+ },
+ {
+  "id": "B495",
+  "group": "Non-fiction",
+  "section": "Science & Nature",
+  "title": "Health Through God's Pharmacy",
+  "author": "Maria Treben"
+ },
+ {
+  "id": "B483",
+  "group": "Non-fiction",
+  "section": "Science & Nature",
+  "title": "How to Change Your Mind",
+  "author": "Michael Pollan"
+ },
+ {
+  "id": "B498",
+  "group": "Non-fiction",
+  "section": "Science & Nature",
+  "title": "Magic and Medicine of Plants",
+  "author": "Reader's Digest"
+ },
+ {
+  "id": "B358",
+  "group": "Non-fiction",
+  "section": "Science & Nature",
+  "title": "Medicinal Herbs in the Garden, Field & Marketplace",
+  "author": "Lee Sturdivant; Tim Blakley"
+ },
+ {
+  "id": "B502",
+  "group": "Non-fiction",
+  "section": "Science & Nature",
+  "title": "The Fungal Pharmacy",
+  "author": "Robert Rogers"
+ },
+ {
+  "id": "B494",
+  "group": "Non-fiction",
+  "section": "Science & Nature",
+  "title": "The Hidden Life of Trees",
+  "author": "Peter Wohlleben"
+ },
+ {
+  "id": "B458",
+  "group": "Non-fiction",
+  "section": "Science & Nature",
+  "title": "The Male Herbal",
+  "author": "James Green"
+ },
+ {
+  "id": "B462",
+  "group": "Non-fiction",
+  "section": "Science & Nature",
+  "title": "The Rebel's Apothecary",
+  "author": "Jenny Sansouci"
  },
  {
   "id": "B045",
@@ -1421,11 +2569,32 @@
   "author": "Michael Moore"
  },
  {
+  "id": "B451",
+  "group": "Non-fiction",
+  "section": "Ideas & Society",
+  "title": "Tao Te Ching: A Book About the Way and the Power of the Way",
+  "author": "Lao Tzu; Ursula K. Le Guin"
+ },
+ {
+  "id": "B421",
+  "group": "Non-fiction",
+  "section": "Ideas & Society",
+  "title": "The Active Side of Infinity",
+  "author": "Carlos Castaneda"
+ },
+ {
   "id": "B282",
   "group": "Non-fiction",
   "section": "Ideas & Society",
   "title": "The Collection",
   "author": "Peter Ackroyd"
+ },
+ {
+  "id": "B346",
+  "group": "Non-fiction",
+  "section": "Ideas & Society",
+  "title": "The Daily Stoic",
+  "author": "Ryan Holiday; Stephen Hanselman"
  },
  {
   "id": "B223",
@@ -1477,11 +2646,32 @@
   "author": "Arlene Dickinson"
  },
  {
+  "id": "B413",
+  "group": "Non-fiction",
+  "section": "Business",
+  "title": "Remote",
+  "author": "Jason Fried; David Heinemeier Hansson"
+ },
+ {
+  "id": "B414",
+  "group": "Non-fiction",
+  "section": "Business",
+  "title": "Rework",
+  "author": "Jason Fried; David Heinemeier Hansson"
+ },
+ {
   "id": "B285",
   "group": "Non-fiction",
   "section": "Business",
   "title": "Smartcuts",
   "author": "Shane Snow"
+ },
+ {
+  "id": "B412",
+  "group": "Non-fiction",
+  "section": "Business",
+  "title": "So You Wanna: Start a Food or Beverage Business",
+  "author": "Douglas Raggio"
  },
  {
   "id": "B184",
@@ -1526,11 +2716,39 @@
   "author": ""
  },
  {
+  "id": "B507",
+  "group": "Non-fiction",
+  "section": "Home, Craft & Reference",
+  "title": "1001 Garden Plants & Flowers",
+  "author": "Antje Rugullis; Modeste Herwig"
+ },
+ {
   "id": "B284",
   "group": "Non-fiction",
   "section": "Home, Craft & Reference",
   "title": "642 Things to Write About",
   "author": "San Francisco Writers' Grotto"
+ },
+ {
+  "id": "B497",
+  "group": "Non-fiction",
+  "section": "Home, Craft & Reference",
+  "title": "All About Garden Pools and Fountains",
+  "author": "Ortho Books"
+ },
+ {
+  "id": "B504",
+  "group": "Non-fiction",
+  "section": "Home, Craft & Reference",
+  "title": "Back to Basics",
+  "author": "Reader's Digest"
+ },
+ {
+  "id": "B503",
+  "group": "Non-fiction",
+  "section": "Home, Craft & Reference",
+  "title": "Chatelaine's Gardening Book",
+  "author": "Lois Wilson"
  },
  {
   "id": "B287",
@@ -1540,11 +2758,60 @@
   "author": "Lee Mothes"
  },
  {
+  "id": "B493",
+  "group": "Non-fiction",
+  "section": "Home, Craft & Reference",
+  "title": "Lee's Priceless Recipes",
+  "author": "N. T. Oliver"
+ },
+ {
+  "id": "B469",
+  "group": "Non-fiction",
+  "section": "Home, Craft & Reference",
+  "title": "Perennials for Ontario",
+  "author": "Alison Beck; Kathy Renwald"
+ },
+ {
+  "id": "B500",
+  "group": "Non-fiction",
+  "section": "Home, Craft & Reference",
+  "title": "The Big Book of Backyard Projects",
+  "author": "Lark Books"
+ },
+ {
+  "id": "B506",
+  "group": "Non-fiction",
+  "section": "Home, Craft & Reference",
+  "title": "The Herb Garden",
+  "author": "Malcolm Hillier"
+ },
+ {
   "id": "B183",
   "group": "Non-fiction",
   "section": "Home, Craft & Reference",
   "title": "The Martha Manual",
   "author": "Martha Stewart"
+ },
+ {
+  "id": "B501",
+  "group": "Non-fiction",
+  "section": "Home, Craft & Reference",
+  "title": "The Self-Sufficient Life and How to Live It",
+  "author": "John Seymour"
+ },
+ {
+  "id": "B508",
+  "group": "Non-fiction",
+  "section": "Home, Craft & Reference",
+  "title": "The Vegetable Gardener's Bible",
+  "author": "Edward C. Smith"
+ },
+ {
+  "id": "B499",
+  "group": "Non-fiction",
+  "section": "Home, Craft & Reference",
+  "title": "Vegetables: How to Select, Grow and Enjoy",
+  "author": "Derek Fell"
  },
  {
   "id": "B209",

@@ -10,7 +10,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 D = ROOT / "data"
 
 GERMAN = {"B019", "B024", "B069", "B072", "B073", "B078", "B079", "B082", "B083", "B086", "B091",
-          "B094", "B101", "B102", "B103", "B106", "B169", "B257"}
+          "B094", "B101", "B102", "B103", "B106", "B169", "B257", "B420"}
 
 # blurbs for books that couldn't be identified well enough, kept plain for a public page
 BLURB_FIXES = {
@@ -36,6 +36,9 @@ YEAR_FIXES = {
     "B217": 2005, "B288": 2017, "B164": 1999, "B299": 1994, "B145": 2002,
     "B091": None, "B069": None, "B061": None, "B240": None, "B245": None, "B130": None, "B106": None,
     "B209": None, "B159": None, "B101": None, "B301": None,
+    "B470": 1917, "B435": 1967, "B328": 2007, "B466": 1967, "B464": 1977, "B440": 1992, "B504": 1981,
+    "B498": 1986, "B403": 2007, "B485": 1996, "B488": 2013, "B332": 2008, "B460": 2017, "B361": 1997,
+    "B369": 2005, "B377": 1994, "B379": 2017, "B432": None, "B416": None, "B429": None, "B423": None,
 }
 
 
@@ -96,7 +99,7 @@ books = load("books.json", [])
 meta = load("meta.json", {})
 notes = load("notes.json", {})
 blurbs = {}
-for i in (1, 2, 3):
+for i in (1, 2, 3, 4):
     blurbs.update(load(f"blurbs-{i}.json", {}))
 blurbs.update(BLURB_FIXES)
 
